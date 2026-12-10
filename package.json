@@ -1,0 +1,20 @@
+{
+  "name": "scholars-ride",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --minify --outfile=public/app.js",
+    "dev": "esbuild src/app.js --bundle --outfile=public/app.js --watch"
+  },
+  "dependencies": {
+    "@netlify/database": "^0.5.0",
+    "@netlify/identity": "^1.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
